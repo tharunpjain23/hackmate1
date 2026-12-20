@@ -1,0 +1,15 @@
+body{background:#0b0f19;font-family:'Sora',system-ui,sans-serif;background-image:radial-gradient(60rem 30rem at 10% -10%,#4f46e555,transparent),radial-gradient(40rem 25rem at 100% 0,#9333ea33,transparent);background-attachment:fixed}
+.glass{background:rgba(255,255,255,.05);backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.09);border-radius:14px}
+header.glass,#tabs.glass{border-radius:0;border-width:0 0 1px}#tabs.glass{border-width:1px 0 0}
+.brand{background:linear-gradient(90deg,#818cf8,#c084fc);-webkit-background-clip:text;color:transparent}
+.btn{background:linear-gradient(135deg,#6366f1,#9333ea);color:#fff;padding:.45rem .9rem;border-radius:10px;font-size:.85rem;font-weight:600}
+.btn.ghost{background:rgba(255,255,255,.08)}.btn.red{background:#be123c}.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,button:focus-visible{outline:2px solid #a5b4fc;outline-offset:2px}
+input,select,textarea{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:.5rem .75rem;width:100%;color:#e2e8f0;font-size:.9rem}
+select option{background:#111827}label{font-size:.8rem;color:#94a3b8;display:block;margin:.5rem 0 .2rem}
+.nv{padding:.4rem .8rem;border-radius:9px;color:#94a3b8;font-size:.9rem}.nv.on{background:rgba(129,140,248,.18);color:#fff}
+.chip{font-size:.72rem;padding:.1rem .5rem;border-radius:99px;background:rgba(129,140,248,.18);color:#c7d2fe;margin-right:.25rem;display:inline-block}
+.toast{position:fixed;right:1rem;bottom:5rem;background:#312e81;padding:.7rem 1rem;border-radius:10px;z-index:60;box-shadow:0 8px 30px #0008}.toast.bad{background:#9f1239}
+.bub{max-width:75%;padding:.5rem .8rem;border-radius:16px;margin:.2rem 0;width:fit-content;word-break:break-word}
+.bub.me{background:linear-gradient(135deg,#6366f1,#a855f7);margin-left:auto}.bub.th{background:rgba(255,255,255,.1)}
+.pulse{width:9px;height:9px;border-radius:50%;background:#22c55e;display:inline-block;animation:p 1.6s infinite}@keyframes p{50%{opacity:.35}}
+@media(prefers-reduced-motion:reduce){.pulse{animation:none}}
